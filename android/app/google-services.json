@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "961127591922",
+    "firebase_url": "https://fir-eius4-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "fir-eius4",
+    "storage_bucket": "fir-eius4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:961127591922:android:f92183dde704c54d70456b",
+        "android_client_info": {
+          "package_name": "com.notemobileapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "961127591922-8af9nh2ic2io7gjtuo5718ovn23bi3hd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.notemobileapp",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "961127591922-ka6707kgrbnafodr7ke399f0eflftn9u.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQTCp95iJHUZNuB2mAecerSYozy7kd42w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "961127591922-ka6707kgrbnafodr7ke399f0eflftn9u.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
